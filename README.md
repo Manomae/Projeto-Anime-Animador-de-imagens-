@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🎬 Anime Animator Pro
 
-# Run and deploy your AI Studio app
+Transforme suas ilustrações estáticas de anime em experiências cinematográficas dinâmicas com apenas um clique!
 
-This contains everything you need to run your app locally.
+## 🚀 [ABRIR APLICATIVO AGORA](https://ais-pre-rceqcs3spsv2l5gevth2ss-261247122587.us-east1.run.app)
 
-View your app in AI Studio: https://ai.studio/apps/594c47c2-2e10-41ae-a71d-ab29f43f955b
+---
 
-## Run Locally
+## ✨ Funcionalidades
 
-**Prerequisites:**  Node.js
+- **Presets de Vídeo**: Cinematic Zoom, Pan Dinâmico, Cyber Glitch e muito mais.
+- **Efeitos de Lente**: Texturas de filme antigo, scanlines e vinhetas.
+- **Drag & Drop**: Arraste uma imagem do seu PC ou celular e veja a mágica acontecer.
+- **Leve e Rápido**: Otimizado para rodar diretamente no seu navegador.
 
+## 🛠️ Tecnologias Utilizadas
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **React + Vite** (Interface rápida e moderna)
+- **Framer Motion** (Animações fluidas de 60fps)
+- **Tailwind CSS** (Design polido e responsivo)
+- **Lucide Icons** (Interface intuitiva)
+
+---
+
+## 📖 Como usar?
+
+1. Abra o link do aplicativo.
+2. Arraste uma imagem para o viewport ou cole o link de uma imagem no campo inferior.
+3. Escolha o efeito de animação desejado nos botões inferiores.
+4. Ajuste a intensidade e divirta-se!
+
+---
+
+*Desenvolvido com carinho no Google AI Studio Build.*
